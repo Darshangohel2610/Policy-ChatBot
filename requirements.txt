@@ -1,0 +1,22 @@
+# Web framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Data validation
+pydantic==2.4.2
+
+# AI/ML framework
+agno==0.1.15
+
+# Google AI models (if using Gemini through google-generativeai)
+google-generativeai==0.3.2
+
+# HTTP client (often needed for API integrations)
+httpx==0.25.2
+
+# Environment variables management
+python-dotenv==1.0.0
+
+# Additional common dependencies
+requests==2.31.0
+typing-extensions==4.8.0

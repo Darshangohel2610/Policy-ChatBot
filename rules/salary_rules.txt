@@ -1,0 +1,16 @@
+1. Salary Structure and Payment
+   - Base salary is credited on the 1st of every month
+   - Performance bonuses are evaluated quarterly
+   - Overtime work requires prior approval and is compensated at 1.5x regular rate
+   - Annual increments are based on performance reviews
+
+2. Deductions
+   - Tax deductions as per government regulations
+   - Insurance premium deductions if opted for company insurance
+   - Unauthorized absence leads to proportionate salary deduction
+
+3. Benefits
+   - Annual bonus equivalent to one month's salary
+   - Healthcare insurance coverage
+   - Retirement benefits and pension plans
+   - Stock options after 2 years of service
